@@ -16,7 +16,7 @@ except ImportError:
     sys.exit("mammoth 미설치. `pip3 install --user mammoth` 후 다시 실행.")
 
 DEFAULT_DOCX = "선임간호사 leadership training program 업무매뉴얼_최종.docx"
-SITE_DIR = "site"
+SITE_DIR = "docs"
 IMG_DIR = os.path.join(SITE_DIR, "images")
 
 SECTION_DEFS = [

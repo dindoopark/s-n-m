@@ -5,7 +5,7 @@
 ## 사용법
 
 - 웹: GitHub Pages 배포 URL
-- 로컬: `site/index.html` 더블클릭 또는
+- 로컬: `docs/index.html` 더블클릭 또는
   ```bash
   cd site && python3 -m http.server 8000
   # http://localhost:8000
@@ -14,7 +14,7 @@
 ## 구조
 
 ```
-site/
+docs/
 ├── index.html       메인 페이지
 ├── styles.css       스타일
 ├── app.js           검색·라우팅 로직
@@ -30,4 +30,4 @@ site/
 python3 build.py
 ```
 
-→ `site/data.js`, `site/images/` 자동 재생성. 그 다음 git commit/push.
+→ `docs/data.js`, `docs/images/` 자동 재생성. 그 다음 git commit/push.
