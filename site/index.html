@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>선임간호사 업무매뉴얼</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="brand" id="brandLink">
+      <span class="brand-icon">📘</span>
+      <span class="brand-text">선임간호사 매뉴얼</span>
+    </a>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="키워드 검색 (예: 마약, 격리, CT, 퇴원)" autocomplete="off" />
+      <button id="clearBtn" type="button" aria-label="지우기" hidden>×</button>
+    </div>
+  </div>
+  <ul id="searchResults" class="search-results" hidden></ul>
+</header>
+
+<main id="main">
+  <!-- Home view: card grid -->
+  <section id="home" class="view">
+    <h1 class="page-title">목차</h1>
+    <p class="page-sub">필요한 항목을 선택하거나 위에서 키워드로 검색하세요.</p>
+    <div id="cardGrid" class="card-grid"></div>
+  </section>
+
+  <!-- Section view: shown when a card is clicked -->
+  <section id="section" class="view" hidden>
+    <button class="back-btn" id="backBtn">← 목차로</button>
+    <article id="sectionContent" class="section-content"></article>
+  </section>
+</main>
+
+<!-- Lightbox for images -->
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lightbox-close" aria-label="닫기">×</button>
+  <img id="lightboxImg" alt="" />
+</div>
+
+<script src="data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/minisearch@7.1.0/dist/umd/index.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

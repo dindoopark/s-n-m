@@ -1,0 +1,25 @@
+# 원본 문서 (필요시 업로드 가능, 기본은 제외)
+*.docx
+*.pdf
+
+# 빌드 중간 산출물
+site/_raw.html
+site/sections.json
+
+# Claude Code 로컬 상태
+.claude/
+
+# OS / 에디터
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
